@@ -16,7 +16,7 @@ import type { FloatingCardData, NetworkPathData } from "./types";
 export const floatingCards: FloatingCardData[] = [
   {
     id: "company-page-visitors",
-    label: "KNOWLEDGE GRAPH",
+    label: "ENCRYPTED VAULT",
     icon: PanelTop,
     left: (292 / 734) * 100,
     top: (25 / 405) * 100,
@@ -25,7 +25,7 @@ export const floatingCards: FloatingCardData[] = [
   },
   {
     id: "linkedin-followers",
-    label: "Resource Graph",
+    label: "GUARDIAN CONSENSUS",
     icon: LinkedinIcon,
     left: (140 / 734) * 100,
     top: (78 / 405) * 100,
@@ -34,7 +34,7 @@ export const floatingCards: FloatingCardData[] = [
   },
   {
     id: "post-engagers",
-    label: "Learning Intelligence",
+    label: "SIGNED EVENTS",
     icon: Copy,
     left: (429 / 734) * 100,
     top: (78 / 405) * 100,
@@ -43,7 +43,7 @@ export const floatingCards: FloatingCardData[] = [
   },
   {
     id: "post-commenters",
-    label: "Student Graph",
+    label: "PUBLIC VERIFICATION",
     icon: MessageSquareShare,
     left: (40 / 734) * 100,
     top: (178 / 405) * 100,
@@ -52,7 +52,7 @@ export const floatingCards: FloatingCardData[] = [
   },
   {
     id: "post-visitors",
-    label: "Memory Graph",
+    label: "SECURED",
     icon: UserSearch,
     left: (519 / 734) * 100,
     top: (178 / 405) * 100,
@@ -133,7 +133,7 @@ export const networkPaths: NetworkPathData[] = [
 export const mobileFloatingCards: FloatingCardData[] = [
   {
     id: "company-page-visitors",
-    label: "KNOWLEDGE GRAPH",
+    label: "ENCRYPTED VAULT",
     icon: PanelTop,
     left: (126 / 433) * 100,
     top: (5 / 320) * 100,
@@ -142,7 +142,7 @@ export const mobileFloatingCards: FloatingCardData[] = [
   },
   {
     id: "linkedin-followers",
-       label: "Resource Graph",
+    label: "GUARDIAN CONSENSUS",
     icon: LinkedinIcon,
     left: (56 / 433) * 100,
     top: (64 / 320) * 100,
@@ -151,30 +151,12 @@ export const mobileFloatingCards: FloatingCardData[] = [
   },
   {
     id: "post-engagers",
-    label: "Learning Intelligence",
+    label: "SIGNED EVENTS",
     icon: Copy,
     left: (227 / 433) * 100,
     top: (64 / 320) * 100,
     width: (150 / 433) * 100,
     delay: 0.25,
-  },
-  {
-    id: "post-commenters",
-  label: "Student Graph",
-    icon: MessageSquareShare,
-    left: (56 / 433) * 100,
-    top: (132 / 320) * 100,
-    width: (150 / 433) * 100,
-    delay: 0.4,
-  },
-  {
-    id: "post-visitors",
-    label: "Memory Graph",
-    icon: UserSearch,
-    left: (227 / 433) * 100,
-    top: (132 / 320) * 100,
-    width: (150 / 433) * 100,
-    delay: 0.4,
   },
 ];
 
@@ -220,17 +202,5 @@ export const mobileNetworkPaths: NetworkPathData[] = [
       { id: "pe-diag", cx: 262, cy: 114, delay: 0.15 },
       { id: "pe-corridor", cx: 223, cy: 148, delay: 0.3 },
     ],
-  },
-  {
-    id: "post-commenters",
-    d: "M131,164 L178,190",
-    delay: 0,
-    dots: [{ id: "pc-mid", cx: 154, cy: 177, delay: 0.2 }],
-  },
-  {
-    id: "post-visitors",
-    d: "M302,164 L254,190",
-    delay: 0,
-    dots: [{ id: "pv-mid", cx: 278, cy: 177, delay: 0.2 }],
   },
 ];

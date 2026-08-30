@@ -14,7 +14,7 @@ const studentBubbleVariants = {
   }
 };
 
-const aceraaBubbleVariants = {
+const prameyaaBubbleVariants = {
   hidden: { opacity: 0, y: 20, scale: 0.95 },
   visible: { 
     opacity: 1, 
@@ -46,17 +46,17 @@ export function RealExample() {
             </div>
           </motion.div>
 
-          {/* Aceraa Bubble */}
+          {/* Prameyaa Bubble */}
           <motion.div 
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
-            variants={aceraaBubbleVariants}
+            variants={prameyaaBubbleVariants}
             className="flex justify-end"
           >
             <div className="max-w-2xl bg-[#F4F8FF] border border-[#5B8CFF]/20 rounded-2xl rounded-tr-sm p-8 shadow-md relative overflow-hidden">
               <div className="absolute top-0 right-0 w-1 h-full bg-[#5B8CFF]" />
-              <p className="text-sm text-[#5B8CFF] uppercase tracking-widest font-medium mb-4">Aceraa</p>
+              <p className="text-sm text-[#5B8CFF] uppercase tracking-widest font-medium mb-4">Prameyaa</p>
               <div className="space-y-6 text-xl md:text-2xl font-light text-gray-900 leading-relaxed">
                 <p className="font-medium text-gray-900">No.</p>
                 <p>You're actually struggling with <span className="text-[#5B8CFF] font-medium">Free Body Diagrams</span>.</p>

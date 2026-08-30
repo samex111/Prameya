@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Aceraa",
-  description: "Building the Intelligence Layer for Every Student",
+  title: "Prameya - Provable Truth",
+  description: "Cryptographic enforcement for high-stakes examinations.",
 };
 export default function RootLayout( { children }: { children: React.ReactNode }) {
   return (

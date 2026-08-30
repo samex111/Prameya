@@ -30,7 +30,7 @@ export function TheFuture() {
           </div>
           
           <p className="pt-16 font-cormorant-garamond italic text-[#5B8CFF]">
-            Aceraa is building that future.
+            Prameyaa is building that future.
           </p>
         </motion.div>
       </div>

@@ -18,10 +18,10 @@ export function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "Vision", href: "#vision" },
-    { name: "Research", href: "#research" },
-    { name: "Features", href: "#features" },
-    { name: "About", href: "#about" },
+    { name: "Vision", id: "how-it-works" },
+    { name: "Research", id: "demo" },
+    { name: "Features", id: "features" },
+    { name: "About", id: "about" },
   ];
 
   return (
@@ -32,30 +32,32 @@ export function Navbar() {
         className={cn(
           "max-w-[720px] w-full flex items-center justify-between rounded-full px-6 py-3 transition-all duration-500 pointer-events-auto",
           isScrolled
-            ? "bg-[#060810]/90 backdrop-blur-2xl border border-white/10 shadow-2xl"
+            ? "bg-black/90 backdrop-blur-2xl border border-white/10 shadow-2xl"
             : "bg-transparent border border-white/0",
         )}
       >
         <div className="flex items-center gap-2">
           <span className="text-xl font-medium tracking-tight font-cormorant-garamond italic">
-            Aceraa
+            Prameya
           </span>
         </div>
 
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
-            <a
+            <button
               key={link.name}
-              href={link.href}
+              onClick={() => document.getElementById(link.id)?.scrollIntoView({ behavior: 'smooth' })}
               className="text-sm font-light text-white/70 hover:text-white transition-colors"
             >
               {link.name}
-            </a>
+            </button>
           ))}
         </div>
 
         <div className="flex items-center gap-3">
-          <button className="hidden sm:flex items-center gap-1 text-sm font-medium bg-white text-[#060810] px-5 py-2 rounded-full hover:scale-105 active:scale-95 transition-all group">
+          <button 
+            onClick={() => document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' })}
+            className="hidden sm:flex items-center gap-1 text-sm font-medium bg-white text-[#060810] px-5 py-2 rounded-full hover:scale-105 active:scale-95 transition-all group">
             Join Vision
             <ArrowUpRight
               size={14}
@@ -78,11 +80,11 @@ export function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="fixed inset-0 bg-[#060810] z-[60] flex flex-col p-10 pointer-events-auto"
+            className="fixed inset-0 bg-black z-[60] flex flex-col p-10 pointer-events-auto"
           >
             <div className="flex justify-between items-center mb-16">
               <span className="text-2xl font-medium font-cormorant-garamond italic">
-                Aceraa
+                Prameya
               </span>
               <button onClick={() => setMobileMenuOpen(false)}>
                 <X size={24} />
@@ -91,21 +93,28 @@ export function Navbar() {
 
             <div className="flex flex-col gap-8">
               {navLinks.map((link, idx) => (
-                <motion.a
+                <motion.button
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: idx * 0.1 }}
                   key={link.name}
-                  href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="text-4xl font-light text-white/90"
+                  onClick={() => {
+                    setMobileMenuOpen(false);
+                    document.getElementById(link.id)?.scrollIntoView({ behavior: 'smooth' });
+                  }}
+                  className="text-4xl font-light text-white/90 text-left"
                 >
                   {link.name}
-                </motion.a>
+                </motion.button>
               ))}
             </div>
 
-            <button className="mt-auto w-full bg-white text-[#060810] py-4 rounded-2xl text-lg font-medium">
+            <button 
+              onClick={() => {
+                setMobileMenuOpen(false);
+                document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+              className="mt-auto w-full bg-white text-[#060810] py-4 rounded-2xl text-lg font-medium">
               Join the Vision
             </button>
           </motion.div>

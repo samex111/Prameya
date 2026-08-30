@@ -71,9 +71,9 @@ function InteractiveCard({ card, delay }) {
   );
 }
 
-export function InsideAceraa() {
+export function InsidePrameyaa() {
   return (
-    <SectionWrapper id="inside-aceraa">
+    <SectionWrapper id="inside-prameyaa">
       <div className="max-w-6xl mx-auto py-8">
         <motion.div
           variants={stagger}

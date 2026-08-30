@@ -8,7 +8,7 @@ import { fadeUp } from "@/lib/motion";
 const FLOW_STEPS = [
   "You solve",
   "You make mistakes",
-  "Aceraa identifies why",
+  "Prameyaa identifies why",
   "Updates your learning model",
   "Recommends your next best step",
 ];
